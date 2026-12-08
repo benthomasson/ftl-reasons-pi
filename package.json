@@ -4,6 +4,7 @@
   "description": "Pi extension for Truth Maintenance System belief networks",
   "type": "module",
   "keywords": ["pi-package"],
+  "files": ["extensions", "README.md"],
   "license": "MIT",
   "pi": {
     "extensions": ["./extensions/reasons.ts"]
