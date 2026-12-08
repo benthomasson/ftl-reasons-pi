@@ -9,7 +9,7 @@
     "extensions": ["./extensions/reasons.ts"]
   },
   "dependencies": {
-    "ftl-reasons-ts": "file:../ftl-reasons-ts"
+    "ftl-reasons-ts": "^0.1.0"
   },
   "peerDependencies": {
     "@earendil-works/pi-coding-agent": "*",
